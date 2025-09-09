@@ -1,0 +1,6 @@
+obj/
+highscore.txt
+# Ignore all .exe and .dll files
+*.exe
+*.dll
+.vscode
